@@ -1,0 +1,581 @@
+/* =========================================
+   DOCTOR DASHBOARD
+========================================= */
+
+.doctor-dashboard {
+  padding: 34px;
+  color: #193a3d;
+  min-height: 100vh;
+  background: #f4f8f7;
+}
+
+.doctor-welcome,
+.doctor-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.doctor-eyebrow {
+  color: #168b79;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.doctor-welcome h1 {
+  font-size: 30px;
+  margin: 10px 0;
+  font-weight: 750;
+}
+
+.doctor-welcome p,
+.doctor-section-heading p {
+  color: #829291;
+  font-size: 13px;
+  margin: 0;
+}
+
+.doctor-today {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  background: white;
+  padding: 13px 17px;
+  border: 1px solid #e8efed;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.doctor-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 30px 0;
+}
+
+.doctor-stat-card,
+.doctor-queue-card {
+  background: white;
+  border: 1px solid #e8efed;
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.doctor-stat-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.doctor-stat-icon svg {
+  width: 19px;
+}
+
+.doctor-stat-icon.teal {
+  background: #e5f6f2;
+  color: #15947f;
+}
+
+.doctor-stat-icon.blue {
+  background: #eaf1fc;
+  color: #5488ce;
+}
+
+.doctor-stat-icon.green {
+  background: #e8f6ec;
+  color: #35965b;
+}
+
+.doctor-stat-icon.orange {
+  background: #fff1e4;
+  color: #d58b3c;
+}
+
+.doctor-stat-card p {
+  color: #778987;
+  font-size: 12px;
+  margin: 17px 0 5px;
+}
+
+.doctor-stat-card h2 {
+  font-size: 30px;
+  margin: 0;
+}
+
+.doctor-stat-card small {
+  display: block;
+  color: #a1adaa;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+.doctor-queue-card {
+  padding: 26px;
+}
+
+.doctor-section-heading h2 {
+  font-size: 21px;
+  margin: 7px 0;
+}
+
+.doctor-refresh,
+.doctor-view-button {
+  border: 0;
+  background: #e9f5f2;
+  color: #168b79;
+  padding: 10px 14px;
+  border-radius: 9px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.doctor-table-wrap {
+  overflow-x: auto;
+  margin-top: 25px;
+}
+
+.doctor-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 12px;
+}
+
+.doctor-table th {
+  color: #849391;
+  background: #f7faf9;
+  font-weight: 650;
+}
+
+.doctor-table th,
+.doctor-table td {
+  padding: 16px 13px;
+  border-bottom: 1px solid #edf1ef;
+  white-space: nowrap;
+}
+
+.doctor-table td strong,
+.doctor-table td small {
+  display: block;
+}
+
+.doctor-table td small {
+  color: #96a29f;
+  margin-top: 5px;
+}
+
+.doctor-status {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  background: #edf4f2;
+  color: #52756e;
+}
+
+.doctor-status.completed {
+  background: #e5f6eb;
+  color: #27804b;
+}
+
+.doctor-status.booked {
+  background: #eaf1fc;
+  color: #4275b7;
+}
+
+.doctor-status.cancelled {
+  background: #fff0ee;
+  color: #c65b51;
+}
+
+.doctor-empty {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #81918e;
+  text-align: center;
+  gap: 8px;
+}
+
+.doctor-empty h3,
+.doctor-empty p {
+  margin: 0;
+}
+
+.doctor-empty p {
+  font-size: 12px;
+}
+
+.doctor-error {
+  padding: 20px;
+  color: #b5473f;
+}
+
+/* =========================================
+   APPOINTMENT ACTION BUTTONS
+========================================= */
+
+.doctor-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.doctor-complete-button,
+.doctor-noshow-button {
+  border: 0;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.doctor-complete-button {
+  background: #e5f5ed;
+  color: #238653;
+}
+
+.doctor-noshow-button {
+  background: #fff0ed;
+  color: #c45b50;
+}
+
+.doctor-complete-button:disabled,
+.doctor-noshow-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.doctor-action-done {
+  color: #82918e;
+  font-size: 11px;
+}
+
+/* =========================================
+   PRESCRIPTION MODAL
+========================================= */
+
+.prescription-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(16, 45, 43, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  backdrop-filter: blur(3px);
+}
+
+.prescription-modal {
+  width: min(760px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 25px 80px rgba(16, 45, 43, 0.25);
+  color: #193a3d;
+}
+
+.prescription-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 25px 28px;
+  border-bottom: 1px solid #edf1ef;
+}
+
+.prescription-modal-header span {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #168b79;
+}
+
+.prescription-modal-header h2 {
+  margin: 8px 0;
+  font-size: 22px;
+  color: #193a3d;
+}
+
+.prescription-modal-header p {
+  margin: 0;
+  color: #879692;
+  font-size: 11px;
+}
+
+.prescription-close,
+.prescription-medicine-title button {
+  border: 0;
+  background: transparent;
+  color: #71817e;
+  cursor: pointer;
+}
+
+.prescription-close {
+  padding: 7px;
+  border-radius: 8px;
+}
+
+.prescription-close:hover {
+  background: #f0f5f3;
+}
+
+.prescription-form-body {
+  padding: 25px 28px;
+}
+
+.prescription-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #526965;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.prescription-field span {
+  color: #d45e52;
+}
+
+.prescription-field input,
+.prescription-field textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e1eae6;
+  border-radius: 9px;
+  outline: none;
+  color: #294744;
+  font-size: 12px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.prescription-field input:focus,
+.prescription-field textarea:focus {
+  border-color: #15947f;
+  box-shadow: 0 0 0 3px rgba(21, 148, 127, 0.08);
+}
+
+.prescription-field textarea {
+  resize: vertical;
+  min-height: 75px;
+}
+
+.prescription-medicines-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0 15px;
+  gap: 12px;
+}
+
+.prescription-medicines-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 5px;
+  font-size: 15px;
+  color: #254541;
+}
+
+.prescription-medicines-heading p {
+  margin: 0;
+  color: #91a09c;
+  font-size: 11px;
+}
+
+.prescription-add {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #e9f5f1;
+  color: #168b79;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.prescription-add:hover {
+  background: #d9eee7;
+}
+
+.prescription-medicine-card {
+  padding: 17px;
+  border: 1px solid #e7efeb;
+  border-radius: 12px;
+  margin-bottom: 17px;
+  background: #fbfdfc;
+}
+
+.prescription-medicine-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  color: #31544e;
+  font-size: 12px;
+}
+
+.prescription-medicine-title button {
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.prescription-medicine-title button:hover {
+  background: #fff0ee;
+  color: #c45b50;
+}
+
+.prescription-fields-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 15px;
+}
+
+.prescription-error {
+  padding: 12px;
+  background: #fff0ee;
+  color: #b94d44;
+  border-radius: 8px;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.prescription-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 18px 28px;
+  border-top: 1px solid #edf1ef;
+  background: #ffffff;
+  border-radius: 0 0 18px 18px;
+}
+
+.prescription-cancel,
+.prescription-save {
+  padding: 11px 16px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.prescription-cancel {
+  background: #ffffff;
+  border: 1px solid #e1eae6;
+  color: #71817e;
+}
+
+.prescription-save {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #138b79;
+  color: #ffffff;
+  border: 0;
+}
+
+.prescription-save:hover {
+  background: #0e7768;
+}
+
+.prescription-save:disabled,
+.prescription-cancel:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+  .doctor-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .doctor-dashboard {
+    padding: 18px;
+  }
+
+  .doctor-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .doctor-stat-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .doctor-stat-card {
+    padding: 15px;
+  }
+
+  .doctor-queue-card {
+    padding: 16px;
+  }
+
+  .prescription-fields-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prescription-modal-header,
+  .prescription-form-body {
+    padding: 18px;
+  }
+
+  .prescription-modal-footer {
+    padding: 15px 18px;
+  }
+
+  .prescription-medicines-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+/* Required field label styling */
+.prescription-field .required-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #193a3d;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.prescription-field .required-star {
+  color: #e04444;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+}
+.prescription-success {
+  padding: 12px 14px;
+  margin-top: 12px;
+  border-radius: 8px;
+  background: #e8f6ef;
+  color: #16845b;
+  border: 1px solid #c5ead8;
+  font-size: 13px;
+  font-weight: 600;
+}

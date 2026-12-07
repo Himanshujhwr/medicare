@@ -1,0 +1,307 @@
+.doctor-dashboard {
+  padding: 34px;
+  color: #193a3d;
+  min-height: 100vh;
+  background: #f4f8f7;
+}
+
+.doctor-welcome,
+.doctor-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.doctor-eyebrow {
+  color: #168b79;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.doctor-welcome h1 {
+  font-size: 30px;
+  margin: 10px 0;
+  font-weight: 750;
+}
+
+.doctor-welcome p,
+.doctor-section-heading p {
+  color: #829291;
+  font-size: 13px;
+  margin: 0;
+}
+
+.doctor-today {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  background: white;
+  padding: 13px 17px;
+  border: 1px solid #e8efed;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.doctor-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 30px 0;
+}
+
+.doctor-stat-card,
+.doctor-queue-card {
+  background: white;
+  border: 1px solid #e8efed;
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.doctor-stat-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.doctor-stat-icon svg {
+  width: 19px;
+}
+
+.doctor-stat-icon.teal {
+  background: #e5f6f2;
+  color: #15947f;
+}
+.doctor-stat-icon.blue {
+  background: #eaf1fc;
+  color: #5488ce;
+}
+.doctor-stat-icon.green {
+  background: #e8f6ec;
+  color: #35965b;
+}
+.doctor-stat-icon.orange {
+  background: #fff1e4;
+  color: #d58b3c;
+}
+
+.doctor-stat-card p {
+  color: #778987;
+  font-size: 12px;
+  margin: 17px 0 5px;
+}
+
+.doctor-stat-card h2 {
+  font-size: 30px;
+  margin: 0;
+}
+
+.doctor-stat-card small {
+  display: block;
+  color: #a1adaa;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+.doctor-queue-card {
+  padding: 26px;
+}
+
+.doctor-section-heading h2 {
+  font-size: 21px;
+  margin: 7px 0;
+}
+
+.doctor-refresh,
+.doctor-view-button {
+  border: 0;
+  background: #e9f5f2;
+  color: #168b79;
+  padding: 10px 14px;
+  border-radius: 9px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.doctor-table-wrap {
+  overflow-x: auto;
+  margin-top: 25px;
+}
+
+.doctor-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 12px;
+}
+
+.doctor-table th {
+  color: #849391;
+  background: #f7faf9;
+  font-weight: 650;
+}
+
+.doctor-table th,
+.doctor-table td {
+  padding: 16px 13px;
+  border-bottom: 1px solid #edf1ef;
+  white-space: nowrap;
+}
+
+.doctor-table td strong,
+.doctor-table td small {
+  display: block;
+}
+
+.doctor-table td small {
+  color: #96a29f;
+  margin-top: 5px;
+}
+
+.doctor-status {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  background: #edf4f2;
+  color: #52756e;
+}
+
+.doctor-status.completed {
+  background: #e5f6eb;
+  color: #27804b;
+}
+.doctor-status.booked {
+  background: #eaf1fc;
+  color: #4275b7;
+}
+.doctor-status.cancelled {
+  background: #fff0ee;
+  color: #c65b51;
+}
+
+.doctor-empty {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #81918e;
+  text-align: center;
+  gap: 8px;
+}
+
+.doctor-empty h3,
+.doctor-empty p {
+  margin: 0;
+}
+
+.doctor-empty p {
+  font-size: 12px;
+}
+
+.doctor-error {
+  padding: 20px;
+  color: #b5473f;
+}
+
+@media (max-width: 900px) {
+  .doctor-stat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .doctor-dashboard {
+    padding: 18px;
+  }
+  .doctor-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .doctor-stat-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .doctor-stat-card {
+    padding: 15px;
+  }
+  .doctor-queue-card {
+    padding: 16px;
+  }
+}
+.doctor-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.doctor-complete-button,
+.doctor-noshow-button {
+  border: 0;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.doctor-complete-button {
+  background: #e5f5ed;
+  color: #238653;
+}
+
+.doctor-noshow-button {
+  background: #fff0ed;
+  color: #c45b50;
+}
+
+.doctor-complete-button:disabled,
+.doctor-noshow-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.doctor-action-done {
+  color: #82918e;
+  font-size: 11px;
+}
+.required-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.required-star {
+  color: #d45e52;
+  font-size: 12px;
+  line-height: 1;
+}
+
+/* Prescription field labels */
+.prescription-field {
+  color: #193a3d;
+  font-weight: 600;
+}
+
+.required-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #193a3d;
+  font-weight: 600;
+}
+
+.required-star {
+  color: #e04444;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+}
