@@ -1,0 +1,453 @@
+.patient-lab-tests {
+  padding: 30px;
+  color: #193a3d;
+}
+
+.lab-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.lab-eyebrow {
+  color: #299b86;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.lab-header h1 {
+  margin: 7px 0;
+  font-size: 28px;
+}
+
+.lab-header p {
+  margin: 0;
+  color: #829492;
+  font-size: 14px;
+}
+
+.lab-refresh-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 15px;
+  border: 1px solid #dce9e5;
+  border-radius: 9px;
+  background: white;
+  color: #218f7c;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lab-refresh-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.lab-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 27px;
+}
+
+.lab-stat {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 19px;
+  border: 1px solid #e8efed;
+  border-radius: 13px;
+  background: white;
+}
+
+.lab-stat-icon,
+.lab-test-icon,
+.lab-booking-icon {
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #e6f4ef;
+  color: #269b83;
+}
+
+.lab-stat-icon {
+  width: 44px;
+  height: 44px;
+}
+
+.lab-stat span {
+  display: block;
+  color: #829492;
+  font-size: 11px;
+}
+
+.lab-stat strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 21px;
+}
+
+.lab-tabs {
+  display: flex;
+  gap: 9px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e5eeeb;
+}
+
+.lab-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 15px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #829492;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lab-tabs button.active {
+  border-bottom-color: #218f7c;
+  color: #218f7c;
+}
+
+.lab-tabs button span {
+  display: grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 20px;
+  background: #e6f4ef;
+  color: #218f7c;
+  font-size: 10px;
+}
+
+.lab-test-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.lab-test-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid #e7efec;
+  border-radius: 15px;
+  background: white;
+}
+
+.lab-test-icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 17px;
+}
+
+.lab-test-label {
+  color: #299b86;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.lab-test-card h3 {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.lab-test-description {
+  min-height: 38px;
+  margin: 0;
+  color: #829492;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.lab-test-duration {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 15px;
+  color: #607873;
+  font-size: 11px;
+}
+
+.lab-test-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+  padding: 14px 0;
+  border-top: 1px solid #edf2f0;
+}
+
+.lab-test-price span {
+  color: #829492;
+  font-size: 11px;
+}
+
+.lab-test-price strong {
+  font-size: 17px;
+}
+
+.lab-booking-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: auto;
+}
+
+.lab-booking-controls label {
+  color: #607873;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.lab-booking-controls input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #e1ebe7;
+  border-radius: 8px;
+  background: white;
+  color: #193a3d;
+  font-size: 12px;
+}
+
+.lab-booking-controls button,
+.lab-empty button {
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: 9px;
+  background: #218f7c;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lab-booking-controls button:disabled {
+  background: #d9e3df;
+  color: #829492;
+  cursor: not-allowed;
+}
+
+.lab-bookings-heading {
+  margin-bottom: 15px;
+}
+
+.lab-bookings-heading h2 {
+  margin: 0 0 5px;
+  font-size: 17px;
+}
+
+.lab-bookings-heading p {
+  margin: 0;
+  color: #829492;
+  font-size: 12px;
+}
+
+.lab-booking-list {
+  display: grid;
+  gap: 13px;
+}
+
+.lab-booking-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 19px;
+  border: 1px solid #e7efec;
+  border-radius: 13px;
+  background: white;
+}
+
+.lab-booking-icon {
+  flex-shrink: 0;
+  width: 47px;
+  height: 47px;
+}
+
+.lab-booking-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.lab-booking-info h3 {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+.lab-booking-info p {
+  margin: 0 0 10px;
+  color: #829492;
+  font-size: 11px;
+}
+
+.lab-booking-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.lab-booking-meta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #607873;
+  font-size: 11px;
+}
+
+.lab-booking-info > small {
+  display: block;
+  margin-top: 8px;
+  color: #829492;
+  font-size: 10px;
+}
+
+.lab-booking-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.lab-booking-right > strong {
+  font-size: 14px;
+}
+
+.lab-booking-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.lab-booking-status.booked {
+  background: #fff2d9;
+  color: #a66b0c;
+}
+
+.lab-booking-status.sample-collected {
+  background: #e7efff;
+  color: #4267ad;
+}
+
+.lab-booking-status.completed {
+  background: #e3f5eb;
+  color: #268450;
+}
+
+.lab-booking-status.cancelled {
+  background: #fde9e9;
+  color: #c34a4a;
+}
+
+.lab-report-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #218f7c;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.lab-report-link:hover {
+  text-decoration: underline;
+}
+
+.lab-message {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 15px;
+  margin-bottom: 15px;
+  border-radius: 9px;
+  font-size: 12px;
+}
+
+.lab-message.error {
+  background: #fde9e9;
+  color: #b83f3f;
+}
+
+.lab-message.success {
+  background: #e3f5eb;
+  color: #238451;
+}
+
+.lab-message button {
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.lab-empty {
+  padding: 55px 20px;
+  text-align: center;
+  color: #829492;
+}
+
+.lab-empty h3 {
+  color: #193a3d;
+}
+
+.lab-empty p {
+  font-size: 13px;
+}
+
+.lab-empty button {
+  width: auto;
+  margin-top: 10px;
+  padding: 11px 20px;
+}
+
+@media (max-width: 1000px) {
+  .lab-test-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .patient-lab-tests {
+    padding: 18px;
+  }
+
+  .lab-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .lab-test-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lab-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .lab-booking-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .lab-booking-right {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}

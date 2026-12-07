@@ -1,0 +1,518 @@
+.patient-pharmacy {
+  padding: 30px;
+  color: #193a3d;
+}
+
+.pharmacy-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.pharmacy-eyebrow {
+  color: #299b86;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.pharmacy-header h1 {
+  margin: 7px 0;
+  font-size: 28px;
+}
+
+.pharmacy-header p {
+  margin: 0;
+  color: #829492;
+  font-size: 14px;
+}
+
+.pharmacy-cart-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 17px;
+  border: 0;
+  border-radius: 10px;
+  background: #218f7c;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pharmacy-cart-button span {
+  display: grid;
+  place-items: center;
+  min-width: 23px;
+  height: 23px;
+  padding: 0 5px;
+  border-radius: 20px;
+  background: white;
+  color: #218f7c;
+  font-size: 11px;
+}
+
+.pharmacy-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  height: 52px;
+  border: 1px solid #e3ece9;
+  border-radius: 12px;
+  background: white;
+  color: #829492;
+}
+
+.pharmacy-search input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #193a3d;
+  font-size: 13px;
+}
+
+.pharmacy-search button {
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #829492;
+  cursor: pointer;
+}
+
+.pharmacy-results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 30px 0 18px;
+}
+
+.pharmacy-results-heading h2 {
+  margin: 0 0 5px;
+  font-size: 18px;
+}
+
+.pharmacy-results-heading p {
+  margin: 0;
+  color: #829492;
+  font-size: 12px;
+}
+
+.pharmacy-results-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+  background: #e3f4ef;
+  color: #269b83;
+}
+
+.medicine-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.medicine-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid #e7efec;
+  border-radius: 15px;
+  background: white;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.medicine-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 25px rgba(35, 89, 76, 0.07);
+}
+
+.medicine-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.medicine-image {
+  display: grid;
+  place-items: center;
+  width: 53px;
+  height: 53px;
+  border-radius: 14px;
+  background: #eaf5f1;
+  color: #269b83;
+}
+
+.medicine-stock {
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.medicine-stock.available {
+  background: #e4f5eb;
+  color: #268450;
+}
+
+.medicine-stock.low {
+  background: #fff2d9;
+  color: #a66b0c;
+}
+
+.medicine-stock.out {
+  background: #fde9e9;
+  color: #c34a4a;
+}
+
+.medicine-info {
+  flex: 1;
+  margin-top: 18px;
+}
+
+.medicine-category {
+  color: #299b86;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.medicine-info h3 {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.medicine-description {
+  min-height: 36px;
+  margin: 0;
+  color: #829492;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.medicine-manufacturer {
+  margin: 12px 0 18px;
+  color: #607873;
+  font-size: 11px;
+}
+
+.medicine-card-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid #edf2f0;
+}
+
+.medicine-price-label {
+  display: block;
+  margin-bottom: 5px;
+  color: #829492;
+  font-size: 10px;
+}
+
+.medicine-card-bottom strong {
+  font-size: 17px;
+}
+
+.add-medicine-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 9px;
+  background: #218f7c;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.add-medicine-button:disabled {
+  background: #d9e3df;
+  color: #829492;
+  cursor: not-allowed;
+}
+
+.pharmacy-empty {
+  padding: 55px 20px;
+  text-align: center;
+  color: #829492;
+}
+
+.pharmacy-empty h3 {
+  color: #193a3d;
+}
+
+.pharmacy-empty p {
+  font-size: 13px;
+}
+
+.pharmacy-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.pharmacy-pagination button {
+  padding: 9px 15px;
+  border: 1px solid #dce9e5;
+  border-radius: 8px;
+  background: white;
+  color: #218f7c;
+  cursor: pointer;
+}
+
+.pharmacy-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pharmacy-pagination span {
+  color: #607873;
+  font-size: 12px;
+}
+
+.pharmacy-message {
+  padding: 13px 15px;
+  margin-top: 15px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.pharmacy-message.error {
+  background: #fde9e9;
+  color: #b83f3f;
+}
+
+.pharmacy-message.success {
+  background: #e4f5eb;
+  color: #238451;
+}
+
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(17, 39, 35, 0.38);
+}
+
+.cart-panel {
+  display: flex;
+  flex-direction: column;
+  width: min(440px, 100%);
+  height: 100%;
+  padding: 25px;
+  background: white;
+  box-shadow: -10px 0 35px rgba(0, 0, 0, 0.1);
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #edf2f0;
+}
+
+.cart-header h2 {
+  margin: 0 0 5px;
+  font-size: 20px;
+}
+
+.cart-header p {
+  margin: 0;
+  color: #829492;
+  font-size: 12px;
+}
+
+.cart-close {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 9px;
+  background: #f0f5f3;
+  color: #193a3d;
+  cursor: pointer;
+}
+
+.cart-items {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 0;
+  border-bottom: 1px solid #edf2f0;
+}
+
+.cart-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cart-item-info strong {
+  font-size: 13px;
+}
+
+.cart-item-info span {
+  color: #829492;
+  font-size: 11px;
+}
+
+.cart-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 5px;
+  border: 1px solid #e4ece9;
+  border-radius: 8px;
+}
+
+.quantity-control button {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 5px;
+  background: #edf5f2;
+  color: #218f7c;
+  cursor: pointer;
+}
+
+.quantity-control button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.quantity-control span {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.remove-cart-item {
+  border: 0;
+  background: transparent;
+  color: #c34a4a;
+  cursor: pointer;
+}
+
+.cart-summary {
+  padding-top: 20px;
+  border-top: 1px solid #edf2f0;
+}
+
+.cart-summary > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-summary > div span {
+  color: #607873;
+  font-size: 13px;
+}
+
+.cart-summary > div strong {
+  font-size: 20px;
+}
+
+.cart-summary p {
+  color: #829492;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.checkout-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: 0;
+  border-radius: 10px;
+  background: #218f7c;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.checkout-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cart-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #829492;
+}
+
+.cart-empty h3 {
+  color: #193a3d;
+}
+
+.cart-empty p {
+  font-size: 12px;
+}
+
+@media (max-width: 1050px) {
+  .medicine-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .patient-pharmacy {
+    padding: 18px;
+  }
+
+  .pharmacy-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .medicine-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pharmacy-cart-button {
+    align-self: stretch;
+    justify-content: center;
+  }
+}

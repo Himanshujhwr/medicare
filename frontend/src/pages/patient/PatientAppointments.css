@@ -1,0 +1,283 @@
+.patient-appointments {
+  padding: 30px;
+  color: #193a3d;
+}
+
+.appointments-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.appointments-eyebrow {
+  color: #299b86;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.appointments-header h1 {
+  margin: 7px 0;
+  font-size: 28px;
+}
+
+.appointments-header p {
+  margin: 0;
+  color: #829492;
+  font-size: 14px;
+}
+
+.appointments-header-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: #e3f4ef;
+  color: #269b83;
+}
+
+.appointment-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.appointment-stat {
+  padding: 20px;
+  border: 1px solid #e8efed;
+  border-radius: 14px;
+  background: white;
+}
+
+.appointment-stat span {
+  display: block;
+  color: #829492;
+  font-size: 13px;
+}
+
+.appointment-stat strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 26px;
+}
+
+.appointments-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.appointments-toolbar h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.appointment-filters {
+  display: flex;
+  gap: 7px;
+}
+
+.appointment-filters button {
+  padding: 9px 15px;
+  border: 1px solid #e3ece9;
+  border-radius: 9px;
+  background: white;
+  color: #627b76;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.appointment-filters button.active {
+  background: #218f7c;
+  border-color: #218f7c;
+  color: white;
+}
+
+.appointment-list {
+  display: grid;
+  gap: 13px;
+}
+
+.appointment-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid #e8efed;
+  border-radius: 14px;
+  background: white;
+}
+
+.appointment-date-block {
+  min-width: 105px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #269b83;
+  font-size: 12px;
+}
+
+.appointment-doctor {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 150px;
+}
+
+.doctor-avatar {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #edf5f3;
+  color: #278f7c;
+}
+
+.appointment-doctor h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.appointment-doctor p {
+  margin: 0;
+  color: #829492;
+  font-size: 12px;
+}
+
+.appointment-time {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #607873;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.appointment-status-area {
+  min-width: 125px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+}
+
+.appointment-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.appointment-status.booked {
+  background: #fff3d9;
+  color: #a66b0c;
+}
+
+.appointment-status.completed {
+  background: #e2f5eb;
+  color: #238451;
+}
+
+.appointment-status.cancelled {
+  background: #fde9e9;
+  color: #c34a4a;
+}
+
+.appointment-status.no-show {
+  background: #eeeafa;
+  color: #7154ad;
+}
+
+.prescription-available {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #269b83;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.cancel-appointment-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border: 1px solid #f0dada;
+  border-radius: 8px;
+  background: white;
+  color: #c34a4a;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.cancel-appointment-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.appointments-empty,
+.appointments-loading {
+  padding: 55px 20px;
+  text-align: center;
+  color: #829492;
+}
+
+.appointments-empty {
+  border: 1px dashed #dce9e5;
+  border-radius: 14px;
+  background: white;
+}
+
+.appointments-empty h3 {
+  color: #193a3d;
+}
+
+.appointments-empty p {
+  font-size: 13px;
+}
+
+.appointments-error {
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fde9e9;
+  color: #b83f3f;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .appointment-card {
+    flex-wrap: wrap;
+  }
+
+  .appointment-doctor {
+    flex-basis: 55%;
+  }
+}
+
+@media (max-width: 600px) {
+  .patient-appointments {
+    padding: 18px;
+  }
+
+  .appointment-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .appointments-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .appointment-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

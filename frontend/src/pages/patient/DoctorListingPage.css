@@ -1,0 +1,585 @@
+.doctor-page {
+  min-height: 100vh;
+  color: #183b3b;
+  background: #f5f8f7;
+  font-family: "DM Sans", sans-serif;
+}
+
+.doctor-page-header {
+  height: 72px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #e8efec;
+}
+
+.doctor-back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  color: #6c8580;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.doctor-back-button:hover {
+  color: #087f75;
+}
+
+.doctor-page-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #174c47;
+  font:
+    800 18px "Manrope",
+    sans-serif;
+}
+
+.doctor-brand-mark {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  color: white;
+  background: #118b7d;
+}
+
+.doctor-page-content {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+  padding: 45px 0 24px;
+}
+
+.doctor-intro {
+  margin-bottom: 27px;
+}
+
+.doctor-eyebrow {
+  margin-bottom: 9px;
+  color: #128c7d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.doctor-intro h1 {
+  margin: 0;
+  color: #183e3b;
+  font:
+    800 clamp(30px, 4vw, 40px) "Manrope",
+    sans-serif;
+  letter-spacing: -1.5px;
+}
+
+.doctor-intro h1 span {
+  color: #16a18d;
+}
+
+.doctor-intro p {
+  max-width: 590px;
+  margin: 9px 0 0;
+  color: #879a95;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.doctor-search-panel {
+  padding: 18px;
+  border: 1px solid #e7efeb;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 5px 18px #173d3506;
+}
+
+.doctor-search-box {
+  height: 49px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid #e4eeea;
+  border-radius: 10px;
+  color: #8ba29c;
+  background: #fbfdfc;
+}
+
+.doctor-search-box:focus-within {
+  border-color: #65b9aa;
+  box-shadow: 0 0 0 3px #149b8712;
+}
+
+.doctor-search-box input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  color: #294d47;
+  background: transparent;
+  font-size: 12px;
+}
+
+.doctor-search-box input::placeholder {
+  color: #a2b1ad;
+}
+
+.doctor-search-box button {
+  display: grid;
+  place-items: center;
+  border: 0;
+  color: #8ba29c;
+  background: transparent;
+  cursor: pointer;
+}
+
+.doctor-filter-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 15px;
+}
+
+.doctor-filter-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #6e8982;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.doctor-filter-row select {
+  height: 37px;
+  max-width: 220px;
+  padding: 0 29px 0 11px;
+  border: 1px solid #e7eeeb;
+  border-radius: 8px;
+  outline: 0;
+  color: #55716b;
+  background: white;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.doctor-filter-row select:focus {
+  border-color: #67b8aa;
+}
+
+.doctor-sort-control {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: auto;
+  color: #79928b;
+}
+
+.doctor-clear-button {
+  border: 0;
+  color: #138879;
+  background: transparent;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.doctor-results-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin: 31px 0 15px;
+}
+
+.doctor-results-heading h2 {
+  margin: 0;
+  color: #254945;
+  font:
+    800 17px "Manrope",
+    sans-serif;
+}
+
+.doctor-results-heading p {
+  margin: 5px 0 0;
+  color: #96a8a2;
+  font-size: 11px;
+}
+
+.doctor-results-count {
+  padding: 7px 11px;
+  border-radius: 7px;
+  color: #65827a;
+  background: #eaf4f0;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.doctor-card {
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid #e7efeb;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 3px 14px #173d3505;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-3px);
+  border-color: #c4e2d9;
+  box-shadow: 0 12px 26px #173d3510;
+}
+
+.doctor-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.doctor-avatar {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border: 4px solid #e9f6f1;
+  border-radius: 17px;
+  color: #087d70;
+  background: #dff2eb;
+  font:
+    800 17px "Manrope",
+    sans-serif;
+}
+
+.doctor-available {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 20px;
+  color: #16836d;
+  background: #eaf7ef;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.doctor-available i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #23ae7e;
+}
+
+.doctor-card-info {
+  padding: 14px 0 13px;
+}
+
+.doctor-card-info h3 {
+  overflow: hidden;
+  margin: 0;
+  color: #284a45;
+  font:
+    800 16px "Manrope",
+    sans-serif;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.doctor-specialization {
+  display: inline-block;
+  margin-top: 5px;
+  color: #0d9482;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.doctor-qualification {
+  min-height: 30px;
+  margin: 7px 0 0;
+  color: #93a39e;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.doctor-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 13px 0;
+  border-top: 1px solid #eff3f1;
+  border-bottom: 1px solid #eff3f1;
+}
+
+.doctor-meta-label,
+.doctor-meta strong {
+  display: block;
+}
+
+.doctor-meta-label {
+  margin-bottom: 5px;
+  color: #9aaba5;
+  font-size: 9px;
+}
+
+.doctor-meta strong {
+  color: #355650;
+  font:
+    800 13px "Manrope",
+    sans-serif;
+}
+
+.doctor-timing {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #80968e;
+  font-size: 10px;
+}
+
+.doctor-slot-duration {
+  margin-left: auto;
+  color: #9eaaa5;
+  font-size: 9px;
+}
+
+.doctor-card-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.doctor-card-actions button {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.doctor-profile-button {
+  border: 1px solid #dcebe5;
+  color: #397168;
+  background: white;
+}
+
+.doctor-profile-button:hover {
+  background: #f0f8f4;
+}
+
+.doctor-book-button {
+  border: 1px solid #118879;
+  color: white;
+  background: #118879;
+}
+
+.doctor-book-button:hover {
+  background: #0d7167;
+}
+
+.doctor-empty {
+  padding: 55px 20px;
+  border: 1px dashed #d6e7df;
+  border-radius: 14px;
+  background: white;
+  text-align: center;
+}
+
+.doctor-empty > div {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 13px;
+  border-radius: 17px;
+  color: #138b7c;
+  background: #e8f6f0;
+}
+
+.doctor-empty h3 {
+  margin: 0;
+  color: #355650;
+  font:
+    800 16px "Manrope",
+    sans-serif;
+}
+
+.doctor-empty p {
+  margin: 7px 0 15px;
+  color: #98aaa3;
+  font-size: 11px;
+}
+
+.doctor-empty button,
+.doctor-error button {
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  background: #118879;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.doctor-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #f0d4d4;
+  border-radius: 10px;
+  color: #a24d4d;
+  background: #fff7f7;
+  font-size: 11px;
+}
+
+.doctor-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin: 28px 0 10px;
+}
+
+.doctor-pagination button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border: 1px solid #dfebe5;
+  border-radius: 8px;
+  color: #397168;
+  background: white;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.doctor-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.doctor-pagination span {
+  color: #91a39c;
+  font-size: 10px;
+}
+
+.doctor-pagination strong {
+  color: #315a51;
+}
+
+.doctor-page-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 36px;
+  padding-top: 16px;
+  border-top: 1px solid #e6efeb;
+  color: #9aaba5;
+  font-size: 9px;
+}
+
+.doctor-card-loading {
+  min-height: 280px;
+}
+
+.doctor-loading-avatar,
+.doctor-loading-line {
+  border-radius: 9px;
+  background: linear-gradient(90deg, #edf2ef, #f7f9f8, #edf2ef);
+  background-size: 200% 100%;
+  animation: doctor-shimmer 1.2s infinite;
+}
+
+.doctor-loading-avatar {
+  width: 54px;
+  height: 54px;
+  margin-bottom: 22px;
+}
+
+.doctor-loading-line {
+  height: 12px;
+  margin: 12px 0;
+}
+
+.doctor-loading-line.short {
+  width: 55%;
+}
+
+@keyframes doctor-shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .doctor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .doctor-page-header {
+    padding: 0 5%;
+  }
+  .doctor-page-content {
+    width: 90%;
+    padding-top: 30px;
+  }
+  .doctor-grid {
+    grid-template-columns: 1fr;
+  }
+  .doctor-filter-row {
+    align-items: stretch;
+  }
+  .doctor-filter-label {
+    width: 100%;
+  }
+  .doctor-filter-row select {
+    max-width: none;
+    flex: 1;
+  }
+  .doctor-sort-control {
+    width: 100%;
+    margin-left: 0;
+  }
+  .doctor-sort-control select {
+    width: 100%;
+  }
+  .doctor-page-footer {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 380px) {
+  .doctor-back-button {
+    font-size: 10px;
+  }
+  .doctor-page-brand {
+    font-size: 15px;
+  }
+  .doctor-card {
+    padding: 15px;
+  }
+}

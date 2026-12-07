@@ -1,0 +1,329 @@
+.patient-orders {
+  padding: 30px;
+  color: #193a3d;
+}
+
+.orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.orders-eyebrow {
+  color: #299b86;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.orders-header h1 {
+  margin: 7px 0;
+  font-size: 28px;
+}
+
+.orders-header p {
+  margin: 0;
+  color: #829492;
+  font-size: 14px;
+}
+
+.orders-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 15px;
+  border: 1px solid #dce9e5;
+  border-radius: 9px;
+  background: white;
+  color: #218f7c;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.orders-refresh:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.orders-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 27px;
+}
+
+.order-stat {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 20px;
+  border: 1px solid #e8efed;
+  border-radius: 13px;
+  background: white;
+}
+
+.order-stat-icon,
+.order-icon,
+.order-item-icon {
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #e6f4ef;
+  color: #269b83;
+}
+
+.order-stat-icon {
+  width: 44px;
+  height: 44px;
+}
+
+.order-stat span {
+  display: block;
+  color: #829492;
+  font-size: 11px;
+}
+
+.order-stat strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 20px;
+}
+
+.orders-list {
+  display: grid;
+  gap: 16px;
+}
+
+.order-card {
+  overflow: hidden;
+  border: 1px solid #e6eeeb;
+  border-radius: 14px;
+  background: white;
+}
+
+.order-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+}
+
+.order-icon {
+  width: 46px;
+  height: 46px;
+}
+
+.order-main-info {
+  flex: 1;
+}
+
+.order-main-info > span {
+  display: block;
+  color: #829492;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.order-main-info > strong {
+  display: block;
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.order-main-info small {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #829492;
+  font-size: 11px;
+}
+
+.order-status-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 9px;
+}
+
+.order-status {
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.order-status.placed {
+  background: #fff2d9;
+  color: #a66b0c;
+}
+
+.order-status.processing {
+  background: #e7efff;
+  color: #4267ad;
+}
+
+.order-status.fulfilled {
+  background: #e3f5eb;
+  color: #268450;
+}
+
+.order-status.cancelled {
+  background: #fde9e9;
+  color: #c34a4a;
+}
+
+.order-status-area > strong {
+  font-size: 16px;
+}
+
+.order-card-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 20px;
+  border-top: 1px solid #edf2f0;
+  background: #fafcfb;
+}
+
+.order-card-summary > span {
+  color: #829492;
+  font-size: 11px;
+}
+
+.order-expand-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: transparent;
+  color: #218f7c;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.order-items-list {
+  padding: 5px 20px;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #edf2f0;
+}
+
+.order-item:last-child {
+  border-bottom: 0;
+}
+
+.order-item-icon {
+  width: 37px;
+  height: 37px;
+}
+
+.order-item-info {
+  flex: 1;
+}
+
+.order-item-info strong {
+  display: block;
+  font-size: 12px;
+}
+
+.order-item-info span {
+  display: block;
+  margin-top: 5px;
+  color: #829492;
+  font-size: 10px;
+}
+
+.order-item-price {
+  text-align: right;
+}
+
+.order-item-price strong {
+  display: block;
+  font-size: 12px;
+}
+
+.order-item-price span {
+  display: block;
+  margin-top: 4px;
+  color: #829492;
+  font-size: 10px;
+}
+
+.order-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-top: 1px solid #edf2f0;
+}
+
+.order-card-footer span {
+  color: #607873;
+  font-size: 12px;
+}
+
+.order-card-footer strong {
+  font-size: 15px;
+}
+
+.orders-empty {
+  padding: 55px 20px;
+  text-align: center;
+  color: #829492;
+}
+
+.orders-empty h3 {
+  color: #193a3d;
+}
+
+.orders-empty p {
+  font-size: 13px;
+}
+
+.orders-error {
+  padding: 13px;
+  margin-bottom: 15px;
+  border-radius: 9px;
+  background: #fde9e9;
+  color: #b83f3f;
+  font-size: 13px;
+}
+
+@media (max-width: 750px) {
+  .orders-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .patient-orders {
+    padding: 18px;
+  }
+
+  .orders-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .order-card-header {
+    flex-wrap: wrap;
+  }
+
+  .order-status-area {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
